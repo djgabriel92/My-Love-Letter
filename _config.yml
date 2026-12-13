@@ -1,0 +1,6 @@
+# GitHub Pages / Jekyll configuration for the static love-letter site.
+title: "For My Love · A Promise for Always"
+description: "A love letter and a promise for the life we build together."
+markdown: kramdown
+exclude:
+  - README.md
